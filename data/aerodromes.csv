@@ -1,0 +1,3138 @@
+IATA,CITY_NAME
+ANR,Antwerpen
+,Kleine Brogel
+BRU,Brussels
+CRL,Charleroi
+,Chievres
+,Koksijde
+EBF,Florennes
+KJK,Kortrijk-Wevelgem
+LGG,Liege
+OST,Oostende Brugge
+,Sint Truiden
+ZZZ,Bautzen
+HDF,Heringsdorf
+,Eberswalde
+,Roitzschjora
+,Mueritz
+,Rothenburg/Goerlitz
+,Eggersdorf
+PEF,Peenemuende
+,Welzow
+BER,Berlin
+DRS,Dresden
+ERF,Erfurt
+FRA,Frankfurt
+FMO,Munster/Osnabruck
+HAM,Hamburg
+DUS,Dusseldorf
+MUC,Munich
+NUE,Nurnberg
+LEJ,Leipzig/Halle
+SCN,Saarbruecken
+STR,Stuttgart
+HAJ,Hannover
+BRE,Bremen
+HHN,Frankfurt-Hahn
+XFW,Hamburg
+KEL,Kiel
+LBC,Lubeck
+MGL,Monchengladbach
+PAD,Paderborn-Lippstadt
+DTM,Dortmund
+AGB,Augsburg
+OBF,Oberpfaffenhofen
+FDH,Friedrichshafen
+,Reinsdorf
+,Neuhardenberg
+,Stendal-Borstel
+BYU,Bayreuth
+HOQ,Hof-Plauen
+ZQW,Zweibruecken
+FKB,Karlsruhe/Baden-Baden
+LHA,Lahr
+BWE,Braunschweig
+KSF,Kassel
+GWT,Westerland
+KDL,Kardla
+URE,Kuressaare
+EPU,Parnu
+TLL,Tallinn
+TAY,Tartu
+ENF,Enontekio
+KEV,Halli
+HEM,Helsinki
+HEL,Helsinki
+IVL,Ivalo
+JOE,Joensuu
+JYV,Jyvaskyla
+KEM,Kemi
+KAJ,Kajaani
+KOK,Kokkola
+KAO,Kuusamo
+KTT,Kittila
+KUO,Kuopio
+LPP,Lappeenranta
+MHQ,Mariehamn
+MIK,Mikkeli
+OUL,Oulu
+POR,Pori
+RVN,Rovaniemi
+SVL,Savonlinna
+SOT,Sodankyla
+TMP,Tampere
+TKU,Turku
+UTI,Utti
+VAA,Vaasa
+BFS,Belfast
+BHD,Belfast
+LDY,Londonderry
+BHX,Birmingham
+MAN,Manchester
+NQY,Newquay
+,Boscombe Down
+YEO,Yeovilton
+CWL,Cardiff
+SWS,Swansea
+BRS,Bristol
+LPL,Liverpool
+LTN,London
+BOH,Bournemouth
+SOU,Southampton
+QLA,Lasham
+GCI,Guernsey
+JER,Jersey
+BQH,Biggin Hill
+LGW,London
+LCY,London
+FAB,Farnborough
+LHR,London
+SEN,Southend
+CAX,Carlisle
+BLK,Blackpool
+HUY,Humberside
+LBA,Leeds Bradford
+WRT,Warton
+CEG,Hawarden
+IOM,Isle Of Man
+NCL,Newcastle
+MME,Teesside International
+EMA,Derby
+,Shawbury
+VLY,Valley
+KOI,Kirkwall
+LSI,Sumburgh
+WIC,Wick
+ABZ,Aberdeen
+INV,Inverness
+GLA,Glasgow
+EDI,Edinburgh
+PIK,Prestwick
+BEB,Benbecula
+SYY,Stornoway
+ADX,Leuchars
+LMO,Lossiemouth
+CBG,Cambridge
+NWI,Norwich
+STN,London
+EXT,Exeter
+BZZ,Brize Norton
+NHT,Northolt
+QCY,Coningsby
+,Leeming
+WTN,Waddington
+,Cranwell
+KNF,Marham
+AMS,Amsterdam
+MST,Maastricht
+EIN,Eindhoven
+GRQ,Groningen
+GLZ,Breda
+DHR,Den Helder
+LEY,Lelystad
+LWR,Leeuwarden
+RTM,Rotterdam
+UDE,Uden
+WOE,Bergen Op Zoom
+ORK,Cork
+DUB,Dublin
+NOC,Charlestown
+KIR,Kerry
+,Baldonnel
+SNN,Shannon
+AAR,Aarhus
+BLL,Billund
+CPH,Copenhagen
+EBJ,Esbjerg
+KRP,Karup
+ODE,Odense
+RKE,Copenhagen
+RNN,Bornholm
+CNL,Sindal
+SKS,Vojens
+TED,Thisted
+,Kolding
+FAE,Vagar
+AAL,Aalborg
+LUX,Luxembourg
+AES,Aalesund
+ANX,Andoya
+ALF,Alta
+BOO,Bodo
+BGO,Bergen
+KRS,Kristiansand
+BDU,Bardufoss
+EVE,Harstad-Narvik
+OSL,Oslo
+HAU,Haugesund
+KSU,Kristiansund
+KKN,Kirkenes
+MOL,Molde
+LKL,Lakselv
+OLA,Oerland
+RRS,Roros
+RYG,Rygge
+LYR,Svalbard
+TOS,Tromso
+TRF,Sandefjord
+TRD,Trondheim
+SVG,Stavanger
+BZG,Bydgoszcz
+GDN,Gdansk
+KRK,Krakow
+KTW,Katowice
+,Mielec
+POZ,Poznan
+RZE,Rzeszow
+SZZ,Szczecin
+,Torun
+WAW,Warsaw
+WRO,Wroclaw
+,Linkoping
+,Uppsala
+AGH,Angelholm
+RNB,Ronneby
+GOT,Goteborg
+JKG,Jonkoping
+,Falkoping
+LDK,Lidkoping
+GSE,Goteborg
+KVB,Skovde
+THN,Goteborg
+,Karlsborg
+,Satenas
+MXX,Mora Siljan
+NYO,Stockholm
+,Ljungby
+KID,Kristianstad
+KLR,Kalmar
+MMX,Malmo
+HAD,Halmstad
+VXO,Vaexjoe
+GEV,Gallivare
+KRF,Kramfors-Solleftea
+LYC,Lycksele
+SDL,Sundsvall
+OER,Ornskoldsvik
+KRN,Kiruna
+SFT,Skelleftea
+UME,Umea
+AJR,Arvidsjaur
+ORB,Orebro
+KSD,Karlstad
+VST,Stockholm
+LLA,Lulea
+OSD,Are Ostersund
+,Vidsel
+ARN,Stockholm
+BMA,Stockholm
+BLE,Borlange
+HLF,Hultsfred
+GVX,Gavle
+LPI,Linkoping
+NRK,Norrkoping
+VBY,Visby
+SQO,Storuman
+RMS,Ramstein
+ZCN,Celle
+,Fassberg
+FCN,Nordholz
+GKE,Geilenkirchen
+,Hohn
+RLG,Laage
+WBG,Schleswig
+FNB,Neubrandenburg
+WIE,Wiesbaden
+,Holzdorf
+IGS,Ingolstadt
+LPX,Liepaja
+RIX,Riga
+KUN,Kaunas
+PLQ,Palanga
+SQQ,Siauliai
+VNO,Vilnius
+,Lovington
+,Whiteriver
+,Clarendon
+,Alpine
+,Chinle
+TIA,Tirana
+BOJ,Burgas
+PDV,Plovdiv
+SOF,Sofia
+VAR,Varna
+ECN,Lefkosa
+LCA,Larnaka
+PFO,Pafos
+AKT,Akrotiri
+DBV,Dubrovnik
+OSI,Osijek
+PUY,Pula
+RJK,Rijeka
+,Otocac
+BWK,Supetar
+SPU,Split
+ZAG,Zagreb
+ZAD,Zadar
+ABC,Albacete
+ALC,Alicante
+LEI,Almeria
+OVD,Asturias
+BIO,Bilbao
+BCN,Barcelona
+BJZ,Badajoz
+LCG,A Coruna
+,Granada
+GRO,Girona
+GRX,Granada
+IBZ,Ibiza
+XRY,Jerez
+MJV,Murcia
+LEN,Leon
+MAD,Madrid
+AGP,Malaga
+MAH,Menorca
+OZP,Sevilla
+PMI,Palma De Mallorca
+PNA,Pamplona
+REU,Reus
+ROZ,Cadiz
+SLM,Salamanca
+EAS,San Sebastian
+SCQ,Santiago
+TOJ,Madrid
+VLC,Valencia
+VLL,Valladolid
+VIT,Vitoria
+VGO,Vigo
+SDR,Santander
+ZAZ,Zaragoza
+SVQ,Sevilla
+CQF,Calais
+QQV,Peronne
+,La Fleche
+BYF,Albert
+LTQ,Le Touquet
+AGF,Agen
+,Cazaux
+BOD,Bordeaux
+EGC,Bergerac
+,Toulouse
+CNG,Cognac
+LRH,La Rochelle
+PIS,Poitiers
+MCU,Montlucon Gueret
+LIG,Limoges
+,Mont De Marsan
+NIT,Niort
+TLS,Toulouse
+PUF,Pau
+LDE,Tarbes
+ANG,Angouleme
+BIQ,Biarritz
+ZAO,Cahors
+XAC,Arcachon
+LBI,Albi
+,Jonzac
+DCM,Castres
+,Millau
+,Pons
+RDZ,Rodez
+RYN,Royan
+,Auch
+RCO,Rochefort
+,Brienne
+CMR,Colmar
+DLE,Dole
+OBS,Aubenas
+,St Flour
+XCW,Chaumont
+,Mauleon
+ETZ,Metz Nancy Lorraine
+ANE,Angers
+,Lurcy
+BIA,Bastia
+CLY,Calvi
+FSC,Figari
+AJA,Ajaccio
+SOZ,Solenzara
+CMF,Chambery
+CFE,Clermont-Ferrand
+BOU,Bourges
+XCD,Chalon
+QNJ,Annemasse
+LYS,Lyon
+SYT,St Yan
+RNE,Roanne
+GNB,Grenoble
+VAF,Valence
+VHY,Vichy
+AUR,Aurillac
+CHR,Chateauroux
+LYN,Lyon
+CEQ,Cannes
+EBU,St Etienne
+QIE,Istres
+CCF,Carcassonne
+MRS,Marseille
+NCE,Nice
+XOG,Orange
+PGF,Perpignan
+CTT,Le Castellet
+MPL,Montpellier
+BZR,Beziers
+AVN,Avignon
+QQW,Salon
+,Salon
+,Vinon
+,Avignon
+AVD,Avord
+BVA,Beauvais
+,Chateaudun
+XSU,Saumur
+EVX,Evreux
+LEH,Le Havre
+,Orleans
+XCR,Chalons
+,Lessay
+URO,Rouen
+TUF,Tours
+CET,Cholet
+LBG,Paris
+CDG,Paris
+,Coulommiers
+,Melun
+ORY,Paris
+POX,Pontoise
+VIY,Villacoublay
+QYR,Troyes
+NVS,Nevers
+,Chalons
+QBQ,Besancon
+,Phalsbourg
+LIL,Lille
+XCZ,Charleville-Mezieres
+XVO,Vesoul
+BES,Brest
+CER,Cherbourg
+DNR,Dinard
+DOL,Deauville
+LRT,Lorient
+LDV,Landivisiau
+CFR,Caen
+RNS,Rennes
+LAI,Lannion
+UIP,Quimper
+NTE,Nantes
+SBK,St Brieuc
+MXN,Morlaix
+SNR,St Nazaire
+BSL,Basel
+DIJ,Dijon
+EPL,Epinal
+,Saint Dizier
+ENC,Nancy
+SXB,Strasbourg
+,Luxeuil
+,Cuers
+TLN,Toulon Hyeres
+FNI,Nimes
+,Amberieu
+,Les Mureaux
+PYR,Andravida
+AXD,Alexandroupolis
+VOL,Almiros
+QQO,Elefsis
+JKH,Chios
+IOA,Ioannina
+HER,Iraklion
+KSO,Kastoria
+EFL,Kefallinia
+KLX,Kalamata
+,Kavala
+KGS,Kos
+AOK,Karpathos
+CFU,Kerkira
+KVA,Kavala
+KZI,Kozani
+LXS,Limnos
+LRA,Larissa
+JMK,Mikonos
+MJT,Mitilini
+PVK,Preveza
+,Rodos
+RHO,Rodos
+GPA,Araxos
+CHQ,Chania
+JSI,Skiathos
+SMI,Samos
+JTR,Santorini
+SKU,Skiros
+,Tanagra
+SKG,Thessaloniki
+,Dekelia
+ZTH,Zakinthos
+BUD,Budapest
+DEB,Debrecen
+SOB,Heviz
+,Foligno
+CRV,Crotone
+BRI,Bari
+FOG,Foggia
+TAR,Taranto
+LCC,Lecce
+PSR,Pescara
+BDS,Brindisi
+SUF,Lamezia
+CTA,Catania
+LMP,Lampedusa
+PNL,Pantelleria
+PMO,Palermo
+REG,Reggio Calabria
+TPS,Trapani
+NSY,Catania
+,Reggio Emilia
+,Fano
+AHO,Alghero
+DCI,Decimomannu
+CAG,Cagliari
+OLB,Olbia
+,Biella
+QVA,Varese
+MXP,Milan
+BGY,Bergamo
+TRN,Torino
+GOA,Genoa
+LIN,Milan
+,Cameri
+PMF,Parma
+CUF,Cuneo
+AVB,Aviano
+BZO,Bolzano
+BLQ,Bologna
+TSF,Treviso
+,Udine
+FRL,Forli
+,Ghedi
+VBS,Brescia
+TRS,Trieste
+RMI,Rimini
+,Treviso
+VRN,Verona
+AOI,Ancona
+VCE,Venice
+CIA,Rome
+,Pratica Di Mare
+FCO,Rome
+QFR,Frosinone
+EBA,Marina Di Campo
+QLT,Latina
+NAP,Naples
+PSA,Pisa
+FLR,Florence
+GRS,Grosseto
+,Viterbo
+PEG,Perugia
+LJU,Ljubljana
+MBX,Maribor
+POW,Portoroz
+UHE,Kunovice
+KLV,Karlovy Vary
+OSR,Ostrava
+PED,Pardubice
+PRG,Prague
+BRQ,Brno
+VOD,Prague
+,Vyskov
+TLV,Tel Aviv
+,Eyn Shemer
+,Megiddo
+VDA,Ovda
+MLA,Malta
+GRZ,Graz
+INN,Innsbruck
+KLU,Klagenfurt
+LNZ,Linz
+SZG,Salzburg
+VIE,Vienna
+AVR,Alverca
+SMA,Santa Maria
+BYJ,Beja
+FLW,Flores
+FAO,Faro
+FNC,Madeira
+GRW,Graciosa
+HOR,Horta
+TER,Lajes
+,Monte Real
+,Ovar
+PDL,Ponta Delgada
+PIX,Pico
+OPO,Porto
+PXO,Porto Santo
+LIS,Lisbon
+SJZ,Sao Jorge
+BNX,Banja Luka
+OMO,Mostar
+SJJ,Sarajevo
+TZL,Tuzla
+ARW,Arad
+BCM,Bacau
+BBU,Bucharest
+CND,Constanta
+CLJ,Cluj Napoca
+CRA,Craiova
+OMR,Oradea
+OTP,Bucharest
+SBZ,Sibiu
+SUJ,Satu Mare
+TGM,Targu Mures
+TSR,Timisoara
+GVA,Geneva
+SIR,Sion
+,Ambri
+BRN,Bern
+ZRH,Zurich
+ESB,Ankara
+ANK,Ankara
+,Ankara
+ADA,Adana
+UAB,Adana
+AFY,Afyon
+AYT,Antalya
+GZT,Gaziantep
+KYA,Konya
+MZH,Amasya
+VAS,Sivas
+ASR,Kayseri
+DNZ,Denizli
+ISL,Istanbul
+BZI,Balikesir
+ESK,Eskisehir
+ADB,Izmir
+IGL,Izmir
+DLM,Mugla
+DIY,Diyarbakir
+ERZ,Erzurum
+KSY,Kars
+TZX,Trabzon
+VAN,Van
+KCM,Kahramanmaras
+,Izmir
+BJV,Milas
+SZF,Samsun
+RMO,Chisinau
+OHD,Ohrid
+SKP,Skopje
+GIB,Gibraltar
+BEG,Belgrade
+INI,Nis
+TGD,Podgorica
+TIV,Tivat
+BTS,Bratislava
+KSC,Kosice
+PZY,Piestany
+SLD,Sliac
+,Trencin
+TAT,Poprad
+AFE,Madrid
+MQM,Mardin
+IEG,Zielona Gora
+GOZ,Gorna Oryahovitsa
+QZD,Szeged
+BAY,Baia Mare
+CSB,Caransebes
+IAS,Iasi
+SCV,Suceava
+TCE,Tulcea
+,Beauvechain
+,Bertrix
+,St Hubert
+,Ursel
+,Weelde
+OBL,Zoersel
+AOC,Altenburg
+BBH,Barth
+SGE,Siegerland
+ESS,Essen/Muelheim
+ZQC,Speyer
+ZCC,Baden-Baden
+,Donaueschingen-Villingen
+QFB,Freiburg
+WVN,Wilhelmshaven
+FLF,Flensburg
+,Hanko
+HYV,Hyvinkaa
+KTQ,Kitee
+,Kymi
+,Pudasjarvi
+,Rayskala
+SJY,Seinajoki
+YLI,Ylivieska
+GLO,Gloucestershire
+,Manchester
+,Predannack
+,Helston
+,Merryfield
+,St Athan
+CAL,Campbeltown
+HAW,Haverfordwest
+QUG,Chichester
+BBS,Blackbushe
+LYX,Lydd
+,Brough
+,Woodvale
+ILY,Islay
+DND,Dundee
+TRE,Tiree
+QFO,Duxford
+,North Weald
+,Cranfield
+BEX,Benson
+LKZ,Lakenheath
+MHZ,Mildenhall
+,Wattisham
+ODH,Odiham
+,Wittering
+,Topcliffe
+,Barkston Heath
+MPN,Mount Pleasant
+CFN,Donegal
+WAT,Waterford
+SGD,Sonderborg
+SQW,Skive
+,Aars
+STA,Stauning
+BNN,Bronnoysund
+BJF,Batsfjord
+,Kjeller
+NTB,Notodden
+,Knislinge
+,Moholm
+,Rada
+KSK,Karlskoga
+,Tierp
+,Hagshult
+,Aviken
+HUV,Hudiksvall
+,Jokkmokk
+,Pitea
+,Sattna
+VHM,Vilhelmina
+HFS,Hagfors
+,Arboga
+TYF,Torsby
+EKT,Eskilstuna
+,Ljungbyhed
+IDB,Idre
+HMV,Hemavan
+SPM,Spangdahlem
+GHF,Giebelstadt
+,Buckeburg
+,Laupheim
+,Alhorn
+,Diepholz
+QOE,Noervenich
+,Wittmund
+,Wunstorf
+,Landsberg/Lech
+,Buchel
+,Lechfeld
+,Neuburg
+GEC,Gazimagusa
+,Osijek
+ODB,Cordoba
+,Madrid
+LEU,La Seu D'Urgell
+XVS,Valenciennes
+QAM,Amiens
+PGX,Perigueux
+,Pamiers
+LPY,Le Puy
+,Moulins
+PRP,Propriano
+AUF,Auxerre
+NCY,Annecy
+,Aix
+,Le Luc
+XAS,Ales
+MEN,Mende
+XAB,Abbeville
+XBQ,Blois
+LVA,Laval
+TNF,Paris Saclay Versailles
+,Etain Rouvres
+XME,Maubeuge
+HZB,Merville
+EDM,La Roche-Sur-Yon
+LME,Le Mans
+VNE,Vannes
+XMF,Montbeliard
+,Cambrai
+,Alexandria
+JIK,Ikaria
+KIT,Kithira
+,Megara
+JSY,Syros
+,Kasteli
+,Tripolis
+,Gioia Del Colle
+,Torino
+ALL,Albenga
+QPZ,Piacenza
+,Cervia
+QPA,Padova
+SAY,Siena
+,Rome
+,Grazzanise
+,Wels
+,Zeltweg
+ZAV,Aveiro
+,Montijo
+,Ota
+,Sintra
+,Tancos
+,Les Eplatures
+,Saanen
+EML,Emmen
+VIP,Payerne
+BXO,Buochs
+LUG,Lugano
+,Birrfeld
+ZHI,Grenchen
+ACH,St Gallen
+SMV,Samedan
+,Ankara
+MLX,Malatya
+,Sivrihisar
+TJK,Tokat
+NAV,Kapadokya
+CII,Aydin
+BDM,Balikesir
+CKZ,Canakkale
+,Izmir
+,Kutahya
+USQ,Usak
+KCO,Kocaeli
+YEI,Bursa
+,Manisa
+TEQ,Tekirdag / Corlu
+,Istanbul
+AOE,Eskisehir
+EZS,Elazig
+ERC,Erzincan
+BAL,Batman
+MSR,Mus
+SXZ,Siirt
+NOP,Sinop
+AJI,Agri
+ADF,Adiyaman
+,Izmir
+ISE,Isparta
+EDO,Balikesir
+ESH,Shoreham
+,Milan
+SZY,Olsztyn
+ONQ,Zonguldak
+FRZ,Fritzlar
+FRO,Floro
+OSK,Oskarshamn
+EME,Emden
+,Mona
+,Asiago
+SXL,Sligo
+LCJ,Lodz
+,Rautavaara
+,Bremgarten
+EIB,Eisenach-Kindel
+,Grossenhain
+ZNO,Hildesheim
+QHU,Husum-Schwesing
+,Mengen-Hohentengen
+,Neuhausen Ob Eck
+,Schlotheim
+,Werneuchen
+IDY,Ile D'Yeu
+QNX,Macon Charnay
+,Nancy Ochey
+,St Affrique
+,Ussel
+BRR,Barra
+,Chalgrove
+,Yeovil
+GBA,Kemble
+PJA,Pajala
+EVG,Sveg
+,Deblin
+,Malbork
+,Pruszcz Gdanski
+,Hradec Kralove
+,Mnichovo Hradiste
+,Policka
+,Pribram
+,Touzim
+ZBE,Zabreh
+,Stefanovikion
+,Malacky
+AOT,Aosta
+QAQ,L'Aquila
+,Palermo Boccadifalco
+,Evora
+RGS,Burgos
+,Toledo
+ATH,Athens
+SAW,Istanbul
+ILZ,Zilina
+,Retford
+,Herning
+,Cosford
+,Caernarfon
+HAA,Hasvik
+MHG,Mannheim
+,Niederstetten
+VNT,Ventspils
+OXF,Oxford
+,St Hubert
+,Goetsenhoven
+,Nyiregyhaza
+,Coburg
+,Magdeburg
+FFD,Fairford
+SSJ,Stokka
+,Arvika
+,Boden
+,Muret Lherm
+PRV,Prerov
+,Montlucon Domerat
+SRP,Stord
+QSR,Salerno
+,Uddevalla
+,Eggenfelden
+,Bourg
+,Villefranche
+,Budel
+HFA,Haifa
+,Schwaebisch Hall
+,Wickenburg
+,San Manuel
+,Sells
+,Conchas Dam
+,Benson
+,Los Lunas
+,Borrego Springs
+,Big Bear City
+,Bakersfield
+,Agua Dulce
+,California City
+,Trona
+,Chiriaco Summit
+,Monahans
+,Andrews
+,Gruver
+,Fabens
+,Big Lake
+,Spearman
+,Mc Camey
+,Denver City
+LKN,Leknes
+MEH,Mehamn
+MQN,Mo I Rana
+FDE,Forde
+BVG,Berlevag
+HFT,Hammerfest
+CAT,Cascais
+MJF,Mosjoen
+OSY,Namsos
+HOV,Orsta-Volda
+SDN,Sandane
+SOG,Sogndal
+SVJ,Svolvaer
+SKN,Stokmarknes
+,Dunkeswell
+,Old Buckenham
+,Sleap
+,Wycombe
+NQT,Nottingham
+MQC,Miquelon
+,Derby
+,Earls Colne
+,Fairoaks
+,Fenland
+,Sandtoft
+,Cardigan
+,Amari
+QBS,Verona
+RBM,Straubing
+LTT,La Mole
+JSH,Sitia
+,Vrsac
+,Dubendorf
+CGN,Cologne/Bonn
+QMZ,Mainz/Finthen
+,Jal
+,Bagdad
+,Vega
+,Gila Bend
+,Yucca Valley
+,Mercury
+,Perris
+,Pollock
+NRN,Weeze
+RJL,Logrono
+RVK,Rorvik
+RET,Rost
+VDS,Vadso
+VAW,Vardo
+,Tulln
+,Shobdon
+,Hatch
+,Crane
+,Ballinger
+,Eloy
+,Kearny
+,Rosamond
+,Kernville
+,Taft
+,Hesperia
+,St Joseph
+,Leesville
+,Marble Canyon
+,New Cuyama
+SOJ,Sorkjosen
+,Death Valley National Park
+,Death Valley National Park
+,Wasco
+,Jonesville
+,Buttonwillow
+,Famoso
+HVG,Honningsvag
+PSL,Perth
+,Peterborough
+,Stapleford
+,Denham
+,Wolverhampton
+,Leicester
+,Thruxton
+,Tern Hill
+,Syerston
+,Cumbernauld
+LSZ,Losinj
+QGY,Gyor
+,Marculesti
+ISC,St Mary'S
+,Sinj
+,Wiener Neustadt
+,Newtownards
+,Tatenhill
+,Wellesbourne Mountford
+,Wickenby
+,Lask
+,Leopoldsburg
+,Espanola
+FSP,St Pierre
+BBJ,Bitburg
+,Bad Duerkheim
+,Bad Pyrmont
+,Ballenstedt
+,Biberach A. D. Riss
+BFE,Bielefeld
+BNJ,Bonn-Hangelar
+,Brandenburg-Briest
+,Breitscheid
+,Brilon
+URD,Ebermannstadt
+,Elchingen
+,Ahrenlohe
+,Arnstadt-Alkersleben
+,Allendorf/Eder
+,Allstedt
+QKQ,Anklam
+,Arnbruck
+ZCA,Arnsberg-Menden
+ZCB,Aschaffenburg
+,Bad Neustadt/Saale-Grasberg
+BMK,Borkum
+,Dahlem
+,Damme
+ZSU,Dessau
+ZCV,Dinslaken
+QWR,Donauwoerth-Genderkingen
+,Eisenhuettenstadt
+XHI,Herzogenaurach
+,Kamenz
+ZNV,Koblenz-Winningen
+,Kyritz
+QML,Landshut
+,Leer-Papenburg
+,Leutkirch-Unterzeil
+,Meinerzhagen
+,Merseburg
+NRD,Norderney
+ZPA,Offenburg
+,Peine-Glindenbruchkippe
+,Rendsburg-Schachtholm
+IES,Riesa-Goehlis
+QTK,Rothenburg O.D.T.
+,Fehrbellin
+GTI,Ruegen
+QXH,Schoenhagen
+,Stadtlohn-Vreden
+QPK,Strausberg
+ZQF,Trier-Foehren
+,Tutow
+,Vilshofen
+,Zerbst
+,Rheine
+,Blanchard
+,Thornwell
+,Grobnik
+BXN,Bodrum
+,Guiscriff
+,San Martin
+,Groveland
+,Ancenis
+HOH,Dornbirn
+,Tirol
+,Zell Am See
+,Dobersberg
+,Voeltendorf
+,Altenburg
+,Stockerau
+,Fuerstenfeld
+,St.Michael
+,Trieben
+,Mariazell
+,Timmersdorf
+,Reutte-Hoefen
+,Ferlach
+,Althofen
+,Nikolsdorf
+,Noetsch
+,Wolfsberg
+,Gruenbach
+,Mauterndorf
+,Gmunden/Laakirchen
+,Suben
+,Ried
+,Kapfenberg
+,Niederoeblarn
+,Voeslau
+,Krems
+,Ouessant
+,Roma
+QEF,Frankfurt
+,Falkenberg Loennewitz
+,Hamm
+,Harle
+,Hassfurt
+,Itzehoe
+DPE,Dieppe
+,Aigen
+,Allentsteig
+,Wiener Neustadt
+,Fertoszentmiklos
+,Cewice
+,Miroslawiec
+,Minsk Mazowiecki
+QYD,Oksywie
+,Powidz
+,Swidwin
+,Muenster-Telgte
+ORE,Orleans
+,Poznan
+FMM,Memmingen
+,Reims
+,Halle
+,Osnabrueck
+,Reichelsheim
+DSA,Doncaster Sheffield
+,Drachten
+,Breda
+,Deventer
+,Giessen-Luetzellinden
+,Jesenwang
+EUM,Neumuenster
+,Noerdlingen
+,Pasewalk
+,St. Michaelisdonn
+,Katowice
+,Karlshofen
+,Hoppstaedten-Weiersbach
+,Mindelheim-Mattsies
+QSA,Sabadell
+ENK,Enniskillen
+PEV,Pecs
+,Tuzla
+HGL,Helgoland
+,Auerbach
+,Kulmbach
+,Mannheim
+,Kagerod
+,Muehldorf
+,Warsaw
+,Malatya
+,Argenton
+,Nangis
+,Kihnu Island
+,Rapla
+,Ridali
+,Ruhnu Island
+,Viljandi
+,Narva
+,Spa
+,Lubin
+,Jena
+,Thibodaux
+,Naperville
+,Downers Grove
+,Fallbrook
+,Altenstadt
+,Lahti
+,Nummela
+,St Galmier
+,Uzes
+BWF,Barrow In Furness
+,Glenwood
+,Tehachapi
+JKL,Kalymnos
+RDO,Warsaw
+,Pontivy
+BJY,Belgrade
+HSK,Huesca
+,Denio
+,Gray
+,Saulieu Liernais
+,Toulouse
+XVN,Verdun
+,Lapalisse
+,Borkenberge
+,Maricopa
+,Peach Springs
+,Fresno
+,Georgetown
+,Gualala
+,Oceano
+,Ocotillo Wells
+,Shoshone
+,Seguin
+GNY,Sanliurfa
+HTY,Hatay
+LRS,Leros
+,Bekescsaba
+PAS,Paros
+,Newellton
+,Istanbul
+,Inowroclaw
+,Leczyca
+,Tomaszow Mazowiecki
+,Lake Arthur
+OBN,Oban
+,Ny-Alesund
+,Mamou
+,Lodi
+,Darlowo
+,Mallorca
+JCL,Ceske Budejovice
+,Balchik
+,Primorsko
+,Lesnovo
+ROU,Ruse
+,Kielce
+,Guildford
+,Amendola
+CVU,Corvo
+CSO,Magdeburg
+GZP,Alanya
+,Sarzana
+KVO,Kraljevo
+,Poznan
+,Lanveoc
+,Olsztyn
+,Meadview
+,Pima
+,Superior
+,Jacumba
+,Rio Linda
+,Breaux Bridge
+,Covington
+,Oil City
+,Hickory
+,Estancia
+,Lindrith
+,Alamo
+BGC,Braganca
+VRL,Vila Real
+,Cerklje Ob Krki
+,Slovenj Gradec
+,St Joseph
+ILD,Lleida/Alguaire
+,Ostrow Mazowiecka
+HEI,Heide-Buesum
+PSH,St Peter-Ording
+,Aylesbury
+,Dax Seyresse
+,Montauban
+,Marmande Virazel
+,Amboise
+,Redon
+,Beaune Challanges
+GAT,Gap
+,Wizernes
+LBY,La Baule Escoublac
+,Sedan Douzy
+,Saintes Thenac
+KSJ,Kassos
+MLO,Milos
+LCV,Lucca Tassignano
+BGZ,Braga
+,Neuchatel
+KHJ,Kauhajoki
+ORM,Northampton
+EOI,Eday
+FIE,Fair Isle
+NRL,Kirkwall
+PPW,Kirkwall
+SOY,Stronsay
+NDY,Sanday
+WRY,Westray
+,Stadskanaal
+,Bernay Saint Martin
+,Revel
+,Locarno
+BVE,Brive Souillac
+,Dublin
+LEQ,Penzance
+ACI,St Annes
+RCS,Rochester
+KRH,Redhill
+,Murcia
+,Aachen
+,Achmer
+,Ailertchen
+,Albstadt
+,Altdorf
+,Altena
+,Ampfing
+,Ansbach
+,Anspach
+,Aschersleben
+,Attendorn
+,Backnang
+,Bad Berka
+,Bad Ditzenbach
+,Bad Frankenhausen
+,Bad Gandersheim
+,Bad Hersfeld
+,Bad Kissingen
+,Bad Langensalza
+,Bad Neuenahr
+,Bad Sobernheim
+,Bad Woerishofen
+BMR,Baltrum
+,Inowroclaw
+,Krosno
+WMI,Warsaw
+,Wloclawek
+,Bielsko Biala
+,Bialystok
+,Elblag
+,Grudziadz
+,Gliwice
+,Iwonicz
+,Jelenia Gora
+,Ketrzyn
+,Krakow
+,Kaniow
+,Lublin
+,Leszno
+,Nowy Sacz
+,Nowy Targ
+,Ostrow Wielkopolski
+,Opole
+,Poznan
+,Plock
+,Piotrkow Trybunalski
+,Rybnik
+,Rzeszow
+,Barssel
+,Bartholomae
+,Beilngries
+,Berching
+,Bergneustadt
+,Betzdorf
+,Bienenfarm
+,Binningen
+,Oristano
+,Estancia Don Roberto
+,Wroclaw
+,Watorowo
+,Zamosc
+,Zielona Gora
+,Zywiec
+,Radom
+,Szczecin
+,Slupsk
+,Stalowa Wola
+,Suwalki
+,Przasnysz
+,Miroslawice
+BEV,Beersheba
+,Deelen
+,Selby
+,Ploiesti
+,Aire Sur L'Adour
+,Albertville
+,Alencon
+,Ambert
+,Aubigny
+,Autun
+,Bagnoles
+BAE,Barcelonnette
+,Bellegarde
+,Belle Ile
+,Biscarrosse
+,Bordeaux Leognan
+,Carpentras
+,Cassagnes
+,Castelnaudary
+,Castelsarrasin
+,Chambery
+,Chambley
+,Chartres
+,Chatellerault
+LWK,Lerwick
+,Corte
+,Cosne
+CVF,Courchevel
+,Dijon
+,Dinan
+,Egletons
+,Etampes
+,Eu Mers
+,Figeac
+,Flers
+,Welshpool
+,Fontenay
+,Fontenay
+,Fumel
+,Ghisonaccia
+GFR,Granville
+,Graulhet
+,Grenoble
+,Gueret
+,Haguenau
+,Joigny
+,L'Aigle
+,L'Alpe D'Huez
+,Le Blanc
+,Le Plessis
+,Les Sables D'Olonne
+,Lezignan
+,Libourne
+,Lognes
+,Luneville
+MVV,Megeve
+MFX,Meribel
+,Mimizan
+,Montceau
+,Mont Dauphin
+,Montpellier
+,Mortagne
+,Mulhouse
+,Nogaro
+,Persan
+,Peyresourde
+,Pontarlier
+,Quiberon
+,Revel
+,Saint Die
+,Saint Girons
+,Saint Inglevert
+,Saint Junien
+,Sarlat
+,Sarre Union
+,Sarrebourg
+,Semur
+,Soulac
+,Tours
+,Vendays
+,Villeneuve
+,Banja Luka
+,Borsk
+,Regensburg
+,Oerlinghausen
+,Bohot
+JAM,Bezmer
+,Dolna Mitropoliya
+,Graf Ignatievo
+,Slavonski Brod
+,Vinkovci
+,Vrsar
+,Hvar
+,Cakovec
+,Zvekovac
+,Bjelovar
+,Zagreb
+,Korne
+,Belchin
+,Grivitsa
+,Dolna Banya
+,Draganovtsi
+,Erden
+,Ihtiman
+,Kainardja
+,Kazanlak
+,Ajdovscina
+,Bovec
+,Celje
+,Divaca
+,Lesce
+,Murska Sobota
+,Novo Mesto
+,Postojna
+,Ptuj
+,Sostanj
+,Slovenske Konjice
+,Kbely
+,Pirmasens
+,Brasov
+,Winifred
+,Avalon
+,Alamogordo
+,Conchas Dam
+,Bunkie
+,Wapella
+,Morris
+,Jerseyville
+,Rockford
+,Worms
+COL,Arinagour
+CSA,Scalasaig
+,Amlikon
+,Bad Ragaz
+,Bellechasse
+,Bex
+,Biel-Kappelen
+,Bressaucourt
+,Buttwil
+,La Cote
+,Courtelary
+,Dittingen
+,Ecuvillens
+,Schupfart
+,Gruyeres
+,Hausen Am Albis
+,Langenthal
+,Lausanne
+,Lommis
+,Beromunster
+,Montricher
+,Motiers
+,Olten
+,Reichenbach
+,Schaffhausen
+,Schanis
+,Sitterdorf
+,Fehraltorf
+,Thun
+,Triengen
+,Wangen-Lachen
+,Winterthur
+,Yverdon-Les-Bains
+,Blaubeuren
+,Blumberg
+,Boehlen
+,Bohmte
+,Bopfingen
+,Borken
+,Bottenhorn
+,Brandenburg
+,Bronkow
+,Bruchsal
+,Burg
+,Celle
+,Chemnitz
+,Coburg
+,Dachau
+,Deggendorf
+,Detmold
+,Dierdorf
+,Dingolfing
+,Dinkelsbuehl
+,Donzdorf
+,Ebern
+,Eichstaett
+,Ellwangen
+,Elz
+,Erbach
+,Fulda
+,Fuerstenzell
+,Ganderkesee
+,Gardelegen
+,Gelnhausen
+,Gera
+,Gerstetten
+,Giengen An Der Brenz
+,Ettingshausen
+,Goch
+,Goerlitz
+,Gotha
+,Grabenstetten
+,Grefrath
+,Greiz
+,Griesau
+,Grossrueckerswalde
+,Grube
+,Gundelfingen
+,Guenzburg
+,Gunzenhausen
+,Guestrow
+,Hartenholm
+,Heppenheim
+,Hockenheim
+,Rheinfelden
+,Hettstadt
+,Hetzleser Berg
+,Heubach
+,Hirzenhain
+,Hockenheim
+,Hodenhagen
+,Langenthal
+,Hoexter
+,Huensborn
+,Huettenbusch
+,Idar-Oberstein
+,Illertissen
+,Ingelfingen
+JUI,Juist
+,Kamp-Lintfort
+,Kehl
+,Kempten
+,Kirchdorf
+,Limbazi
+,Klein Muehlingen
+,Klietz/Scharlibbe
+,Klix
+,Konstanz
+,Korbach
+,Krefeld
+,Kuehrstedt
+,Lachen-Speyerdorf
+,Lager Hammelburg
+,Laichingen
+,Langenlonsheim
+LGO,Langeoog
+,Langhennersdorf
+,Laucha
+,Lauenbrueck
+,Lillinghof
+,Lauterbach
+,Leck
+,Leverkusen
+,Lichtenfels
+,Linkenheim
+,Luechow
+,Lueneburg
+,Luesse
+,Mainbullau
+,Marburg-Schoenstadt
+,Marl-Loemuhle
+,Melle
+,Mengeringhausen
+,Meschede-Schueren
+,Michelstadt/Odenwald
+,Mosbach-Lohrbach
+,Mosenberg
+,Muehlhausen
+,Nabern/Teck
+,Nannhausen
+,Nardt
+,Neuburg-Egweil
+,Neuhausen
+,Neumagen-Dhron
+,Neumarkt
+,Neustadt/Aisch
+,Neustadt-Glewe
+,Nienburg-Holzbalge
+NOD,Norden-Norddeich
+,Nordhausen
+NDZ,Nordholz-Spieka
+,Nordhorn-Lingen
+,Northeim
+,Ober-Moerlen
+,Oberrissdorf
+,Oberschleissheim
+,Oehna
+,Oldenburg-Hatten
+,Oppenheim
+,Oschatz
+,Oschersleben
+,Ottengruener Heide
+,Paderborn-Haxterberg
+,Pattonville
+,Pegnitz-Zipser Berg
+,Pennewitz
+,Pfarrkirchen
+,Pfullendorf
+,Pinnow
+,Pirna-Pratzschwitz
+,Plettenberg-Hueinghausen
+,Porta Westfalica
+,Pritzwalk-Sommersberg
+,Purkshof
+,Radolfzell-Stahringen
+,Renneritz
+,Rerik-Zweedorf
+,Rheine-Eschendorf
+,Rinteln
+,Ploessen
+,Rotenburg-Wuemme
+,Rottweil-Zepfenhan
+,Rudolstadt-Groschwitz
+,Saarlouis-Dueren
+,Saarmund
+,Salzgitter-Schaeferstuhl
+,Saulgau
+,Schameder
+,Schleswig-Kropp
+,Schmallenberg-Rennefeld
+,Schmidgaden
+,Schmoldow
+,Schoenberg
+,Schoenebeck-Zackmuende
+,Schwabach-Buechenbach
+,Schwaebisch Hall-Weckrieden
+,Schwabmuenchen
+,Schwandorf
+,Schwarzheide/Schipkau
+,Schweighofen
+,Schweinfurt
+,Schwenningen Am Neckar
+,Sierksdorf/Hof Altona
+,Soest/Bad Sassendorf
+,Soemmerda-Dermsdorf
+,Sonnen
+,Sprossen
+,Stade
+,Stechow-Ferchesar
+,Stoelln/Rhinow
+,Stralsund
+,Suhl-Goldlauter
+,Tannheim
+,Taucha
+,Thalmaessing-Waizenhofen
+,Thannhausen
+,Torgau-Beilrode
+,Traben-Trarbach
+,Treuchtlingen-Bubenheim
+,Uelzen
+,Uetersen/Heist
+,Unterschuepf
+VAC,Varrelbusch
+,Verden-Scharnhorst
+,Vilsbiburg
+,Vogtareuth
+,Wahlstedt
+,Walldorf
+,Wallduern
+AGE,Wangerooge
+,Waren/Vielist
+,Wasserkuppe
+,Weiden/Opf.
+,Weimar-Umpferstedt
+,Weinheim
+,Weissenhorn
+,Sedlitzer See
+,Werdohl-Kuentrop
+,Wershofen/Eifel
+,Wesel-Roemerwardt
+,Weser-Wuemme
+,Westerstede-Felde
+,Wiefelstede/Conneforde
+,Winzeln-Schramberg
+,Wipperfuerth-Neye
+,Wismar
+,Wolfhagen
+,Wuerzburg-Schenkenturm
+OHR,Wyk Auf Foehr
+,Zell-Haidberg
+,Zwickau
+,La Ferte Alais
+,Meaux
+,Bodmin
+,Maidenhead
+,Pierrelatte
+,Pithiviers
+,Loyat
+,Pont Saint Vincent
+,Pont Sur Yonne
+,Maconge
+,Rethel
+,Riberac-Tourette
+,Rion Des Landes
+,Romans
+,Romorantin
+,Ruoms
+,Saint Andre De L'Eure
+,Saint Chamond
+,St.Cyr - L'Ecole
+,Sainte Foy
+,Sainte Leocadie
+,Saint Florentin
+,Saint Gaudens
+,Saint Jean D'Angely Essouvert
+,Saint Jean D'Avelanne
+,Saint Jean En Royans
+,Saint Martin De Londres
+,Saint Pierre D'Oleron
+,Saint Quentin
+,Saint Rambert D'Albon
+,Saint Remy De Maurienne
+,Saint Sulpice Des Landes
+,Saint Valery
+,Sarreguemines
+,Saverne
+,Serres
+,Sezanne
+,Sisteron
+,Soissons
+,Sollieres
+,Strasbourg
+,Tarbes
+,Thouars
+,Til-Chatel
+,Toulouse Bourg
+,Tournus
+,Tours
+,Valreas
+,Vauville
+,Vienne
+,Vierzon
+,Villerupt
+,Vitry En Artois
+,Vitry Le Francois
+,Watford
+CHV,Chaves
+CBP,Coimbra
+,Espinho
+,Ferreira Do Alentejo
+,Leiria
+,Mirandela
+,Mogadouro
+PRM,Portimao
+,Santa Cruz
+,Santarem
+,Vilar De Luz
+VSE,Viseu
+,Alingsas
+,Arbra
+,Avesta
+,Borglanda
+,Boras
+,Brattforsheden
+,Bunge
+,Dala-Jarna
+,Edsbyn
+,Eksharad
+,Eksjo
+,Eskilstuna
+,Eslov
+,Fagerhult
+,Falkenberg
+,Fjallbacka
+,Gagnef
+,Gargnas
+,Gryttjom
+,Gotene
+,Hallviken
+,Hede
+,Herrljunga
+,Hallefors
+,Harnosand
+XWP,Hassleholm
+,Hoganas
+,Kalixfors
+,Katrineholm
+,Koping
+,Landskrona
+,Ljusdal
+,Ludvika
+,Malung
+,Mellansel
+,Mohed
+,Munkfors
+,Norrtalje
+,Optand
+,Orsa
+,Oviken
+,Ramsele
+,Sandvik
+,Siljansnas
+,Cisnadie
+,Overboelare
+,Namur
+,Slivnitsa
+KZS,Kastelorizo
+JTY,Astypalaia
+,Mullingar
+NNR,Galway City
+,Athboy
+BYT,Bantry
+BLY,Belmullet
+,Birr
+,Edenderry
+,Limerick
+INQ,Aran Islands
+IIA,Aran Islands
+IOR,Aran Islands
+KKY,Kilkenny
+,Newcastle
+,Mallow
+,Salisbury
+,Hilversum
+,Middelburg
+,Hoogeveeen
+,Maidstone
+,Zweisimmen
+,Salisbury
+JNX,Naxos
+,Mendig
+IGD,Igdir
+,Berck
+,Puimoisson
+,Puivert
+,Villefranche De Rouergue
+,Voghera
+,Sinsheim
+,Gokceada
+,Papa
+,Kolobrzeg
+,Mollis
+,St Stephan
+,Meiringen
+,Lodrino
+,Alpnach
+,Ottenschlag
+,Altlichtenwarth
+,Lanzen-Turnau
+,Pinkafeld
+,Weiz - Unterfladnitz
+,Kufstein - Langkampfen
+,Feldkirchen - Ossiacher See
+,Mayerhofen
+,St. Donat-Mairist
+,Scharnstein
+,Eferding
+,St. Georgen - Ybbsfeld
+,Hofkirchen
+,Kirchdorf
+,Linz Ost
+,Seitenstetten
+,Stockholm
+,Ameland
+,Bihac
+,Tuzla
+,Livno
+,Prijedor
+,Visoko
+,Udevalla
+,Alleberg
+,Tidaholm
+,Oresten
+,Vargarda
+,Varberg
+,Sjobo Sovde
+,Almhult
+,Smalandsstenar
+,Olanda
+,Visingso
+,Vastervik
+,Vellinge
+,Anholt
+,Aero
+,Kalundborg
+,Laeso
+,Lemvig
+,Morso
+,Krusa-Padborg
+LUZ,Lublin
+,Randers
+,Ringsted
+,Terlet
+,Texel
+,Marathon
+,Sedes
+,Aquino
+,Capua
+,Belluno
+,Lugo Di Romagna
+,Thiene
+,Legnago
+,Pavullo
+,Ravenna
+,Trento
+,Carpi
+,Prati Vecchi Di Aguscello
+,Alessandria
+,Alzate Brianza
+,Calcinate Del Pesce
+KZR,Kutahya
+,Vergiate
+,Vercelli
+,Casale Monferrato
+,Massa Cinquale
+,Cremona
+,Valbrembo
+,Novi Ligure
+,Lecce
+,Udine
+,Ferrara
+,Gorizia
+,Modena
+,Venezia
+,Arezzo
+,Rieti
+,Adazi
+,Cesis
+,Ikshkile
+,Suben
+,Noertrange
+,Netherthorpe
+,Andrewsfield
+,Dubnica
+,Dubova
+,Jasna
+,Martin
+,Nitra
+,Nove Zamky
+,Riidaja
+,Prievidza
+,Partizanske
+,Svidnik
+,Spisska Nova Ves
+,Varstu
+,Belgrade
+,Kraljevo
+,Kostolac
+,Blexen
+,Niksic
+,Novi Sad
+,Hahnweide
+,Pancevo
+,Paracin
+,Ithwiesen
+,Podgorica
+,Smederevo
+,Sremska Mitrovica
+,Smederevska Palanka
+,Subotica
+,Trstenik
+,Uzice
+,Divci
+,Zrenjanin
+,Amougies
+,Cerfontaine
+,Brasschaat
+,Ansbach
+,Grimbergen
+,Hoevenen
+,Grafenwoehr
+,Balen
+,Moorsele
+,Saint Ghislain
+,Zutendaal
+,Verviers
+,Tournai
+,Hasselt
+,Genk
+,Illesheim
+,Jihlava
+,Mikulovice
+,Breclav
+,Benesov
+,Bohunovice
+,Broumov
+,Bubovice
+,Cheb
+,Ceska Lipa
+,Chomutov
+,Medlanky
+,Chrudim
+,Chotebor
+,Dvur Kralove
+,Erpuzice
+,Frydlant
+,Havlickuv Brod
+,Horice
+,Hodkovice
+,Hranice
+,Hosin
+,Horovice
+,La Perdiz
+,Jaromer
+,Jicin
+,Jindrichuv Hradec
+,Krizanov
+,Kladno
+,Kromeriz
+,Kolin
+,Krnov
+,Klatovy
+,Kyjov
+,Liberec
+,Letnany
+,Mlada Boleslav
+,Moravska Trebova
+,Most
+,Nove Mesto
+,Olomouc
+,Zlin
+,Panensky Tynec
+,Pribyslav
+,Prostejov
+,Letkov
+,Podhorany
+,Plasy
+,Plzen
+,Rana
+,Rakovnik
+,Roudnice
+,Rokycany
+,Stankov
+,Stichovice
+,Skutec
+,Slany
+,Sobeslav
+,Strunkovice
+,Strakonice
+,Sumperk
+,Sazena
+,Tabor
+,Tocna
+,Tachov
+,Usti Nad Labem
+,Usti Nad Orlici
+,Vlasim
+,Vysoke Myto
+,Velke Porici
+,Vrchlabi
+,Zbraslavice
+,Zatec
+,Alytus
+,Birzai
+,Druskininkai
+,Ignalina
+,Shaftesbury
+,Presov
+,Wilsche
+,Zamberk
+,Znojmo
+,Namest
+,Caslav
+,Carrer
+,Budaors
+,Jakabszallas
+,Kecskemet
+,Kaposvar
+,Ocseny
+,Siofok
+,Szolnok
+,St. Christol
+,Moret Episy
+,Aavahelukka
+,Ahmosuo
+,Alavus
+,Eura
+,Forssa
+,Baumholder
+,Hohenfels
+,Vilseck
+,Genbole
+,Haapavesi
+,Hailuoto
+,Hameenkyro
+,Iisalmi
+,Immola
+,Jamijarvi
+,Kalajoki
+,Kemijarvi
+,Kiikala
+,Kiuruvesi
+,Kivijarvi
+,Kuhmo
+,Kumlinge
+,Karsamaki
+,Lapinlahti
+,Lieksa-Nurmes
+,Menkijarvi
+,Mantsala
+,Oripaa
+,Pieksamaki
+,Piikajarvi
+,Pokka
+,Punkaharju
+,Pyhasalmi
+,Raahe-Pattijoki
+,Klaipeda
+,Kaunas
+,Kartena
+,Mazeikiai
+,Sasnava
+,Moletai
+,Panevezys
+,Rantasalmi
+,Ranua
+,Panevezys
+,Pociunai
+,Rudiskes
+,Rojunai
+,Barysiai
+,Seduva
+,Estancia La Criolla
+,Telsiai
+,Girona
+,Girona
+,Huesca
+,Castellon
+,Alicante
+,Menorca
+,Taurage
+,Utena
+,Kyviskes
+,Gainsborough
+,Maypole
+,Paluknys
+,Lee-On-Solent
+,Newport
+,Winchester
+,Zarasai
+,Savikko
+,Selanpaa
+,Sulkaharju
+,Suomussalmi
+,Teisko
+,Torbacka
+,Vaala
+,Vampula
+,Viitasaari
+,Tonder
+,Tasinge
+,Braedstrup
+,Samso
+,Slaglille
+,Endelave
+,Fur
+,Fredensborg Castle
+,Gorlose
+,Gorlev
+,Grenaa
+,Holbaek
+,Spjald
+,Viborg
+,Saeby
+,Wredeby
+,Manchester
+,Rarup
+,Hammer
+,Haderslev
+,Korsor
+,Kongsted
+,Arendal
+,Useldange
+,Arlon
+,Assesse
+,Ath
+,Bullingen
+,Doische
+,Genappe
+,Newbury
+,Stowmarket
+,Upminster
+,Wattisham
+,Chipping Norton
+,Cambridge
+,York
+,Lewes
+,Beverley
+,St Neots
+,Bedford
+,Norwich
+,Shipdham
+,Aylesbury
+,Thirsk
+,Basildon
+,Humala
+,Johvi
+,Lyckholm
+,Lousa
+,Ponte De Sor
+,Proenca-A-Nova
+,Seia
+,Winsford
+BBP,Sandown
+,Torrington
+,Glenrothes
+,Wincanton
+SKL,Isle Of Skye
+,Wisbech
+,Newmarket
+,Cirencester
+,Peterborough
+,Freerslev
+,Strubby
+,Whitchurch
+,Truro
+,Unst
+UPV,Upavon
+WHS,Whalsay
+,Challock
+,Thionville
+,Sevilla
+,Jaen
+,Huesca
+,Barcelona
+,Toledo
+,Cuenca
+,Segovia
+,Valladolid
+,Ciudad Real
+,Badajoz
+,Toledo
+,Segovia
+,Soria
+,Caceres
+,Barcelona
+,Malaga
+,Ciudad Real
+,Sevilla
+,Toledo
+,Asturias
+,Segovia
+,Toledo
+,Murcia
+,Huelva
+,Barcelona
+,Valladolid
+,Badajoz
+,Albacete
+,Cordoba
+,Valencia
+,Guadalajara
+,Lugo
+,Ciudad Real
+,Segovia
+,Cuenca
+,Cadiz
+,Valladolid
+,Cadiz
+,Lugo
+,Goeppingen
+,Yvetot
+,Hannut
+,Neerpelt
+,Pont-A-Celles
+,Vresse-Sur-Semois
+,Zuienkerke
+,Grabenstaett
+,Zabok
+,Moosburg
+CIY,Comiso
+KFS,Kastamonu
+TEV,Teruel
+,Finsterwalde
+,Ablitas
+,Ourense
+,Murcia
+,Solleftea
+,Stegeborg
+,Stockholm
+,Storvik
+,Stromstad
+,Uppsala
+,Sunne
+,Saffle
+,Soderhamn
+,Vasteras
+,Ange
+,Asele
+,Alvsbyn
+,Zivinice
+,Bijeljina
+BGG,Bingol
+,Grafenau
+NKT,Sirnak
+,Beauvoir Fromentine
+,Kaegiswil
+,Muenster
+,Raron
+,Burgas
+,Blagoevo
+,Byala
+,Daskal
+,Sofia West
+,Spilve
+,Oostwold
+,Figueira Dos Cavaleiros
+,Kesan
+,Bamberg
+,Montemor-O-Novo
+,Chelm
+,Bad Endorf
+,Waechtersberg
+,Enkoping
+,Segovia
+CDT,Castellon
+,Benton
+OGU,Ordu / Giresun
+YKO,Hakkari
+,Pitesti
+,Kikity
+,Milewo
+,Montana
+,Tsalapitsa
+,Lennundusmuuseum
+,Pride
+,Maritsa
+,Castelo Branco
+ETM,Eilat
+,Sunset
+,Raceland
+,Tokol
+,Nisici
+,Colfax
+,Alexandria
+,Gize
+,Pila
+,Excursion Inlet
+,Soldotna
+,Valdez
+,Big Lake
+,Yukon Charley Rivers
+,Hessmer
+,Iota
+,Winifred
+,Linowiec
+,York
+,Monroe
+,Monroe
+,Borgond
+,Atkar
+,Bacsbokod
+,Balatonkeresztur
+,Balloszog
+,Batonyterenye
+,Bodmer-Felcsut
+,Bony
+,Budakeszi
+,Bukfurdo
+,Cegled
+,Daka
+,Dunakeszi
+,Dunaujvaros
+,Eger
+,Esztergom
+,Godollo
+,Gyongyos
+,Gyorujbarat
+,Gyuro
+,Hajduszoboszlo
+,Hajmasker
+,Hodmezovasarhely
+,Kadarkut
+,Kalocsa
+,Kecsked
+,Kiskoros
+,Kiskunfelegyhaza
+,Kiskunhalas
+,Kiskunlachaza
+,Kunmadaras
+,Kutas
+,Lipot
+,Maklar
+,Kecskemet-Matkopuszta
+,Nagykanizsa
+,Siofok
+,Sopron
+,Pusztaszer
+,Pusztaszer
+,Urhida
+,Sitke
+,Surjany
+,Szarvas
+,Szatymaz
+,Szentes
+,Veszprem
+,Szolnok-Szandaszolos
+,Szombathely
+,Tapioszentmarton
+,Veresegyhaz
+,Zalaegerszeg
+,Zalakaros
+,Duson
+,Loranger
+,Cordoba
+,Astorga
+,Leon
+,Zamora
+,Badajoz
+,Huesca
+,Badajoz
+,Caceres
+,Gruibingen-Nortel
+,Sevilla
+,Murcia
+,A Coruna
+,Cuenca
+,Murcia
+,Murcia
+,Badajoz
+,Palma
+,La Rioja
+,Samsun
+,Sevilla
+,Guadalajara
+,Granada
+,Lielvarde
+ENS,Enschede
+,Deva/Saulesti
+,Czestochowa
+,Anderstorp
+,Horesti
+,Gorski Izvor
+,Vukovar
+,Salamanca
+,De Peel
+,Hydrobase
+,Szabadszallas
+,Gradishte
+,Kardzhali
+,Zerniki
+,Jelenia Gora
+,Lublin
+,Crowley
+,Arad
+,Bistrita
+IST,Istanbul
+,Orange
+,Krakow
+,Toledo
+,Kitzingen
+,Navarra
+RMU,Murcia
+,Kirknewton
+,Isparta
+,Brussels
+,Bad Windsheim
+,Boyce
+,Redstone Aero
+,Tarcin
+,Bosanski Petrovac
+,Ciudad Real
+,Badajoz
+,Honefoss
+,Opole
+,Casarsa
+,Little Rissington
+,Zagreb
+,Kakolewo
+CQM,Ciudad Real
+,Palencia
+,Larnaca
+,Eunice
+SCR,Salen
+,Jaen
+,Toledo
+,Buras
+,Kildyamtsy
+,Mallorca
+,Guadalajara
+,Ciudad Real
+,Kresevo
+,Jennings
+,Kenley
+,Gradistea
+,Houma
+,Verrebroek
+,Buras
+,Clinceni
+,Mallorca
+,Nida
+,Agrinion
+,Chalkidiki
+,Toutsi
+,Roomassaare
+,Kamenica Nad Cirochou
+,Lucenec
+,Senica
+,Cuenca
+,Badajoz
+,Chrcynno
+,Ciudad Real
+,Holic
+,Ocova
+,Ruzomberok
+,Raznany
+,Surany
+,Boleraz
+,Albacete
+,Pontevedra
+,Burgos
+,Palencia
+,Leon
+,Badajoz
+,Et Cetera
+,Swidnica
+,Kauhava
+,Lugo
+,Eutingen Im Gaeu
+,Theroit
+,Zabrezje
+,Albacete
+,Castellon
+,Vadul Lui Voda
+,Backi Jarak
+,Hoya
+,Como
+,Locktow
+KFZ,Kukes
+,Luhacovice
+,Edessa
+,Gabrovo
+,Imsweiler
+,Radzieje
+,Eunice
+,Landsorkje
+,Huesca
+,Toledo
+,Leon
+,Badajoz
+,Sevilla
+,Toledo
+,Varazdin
+RZV,Rize-Artvin
+,Osku
+,Cordoba
+,Guadalajara
+,Toledo
+,Avila
+,Dobra Niva
+,Teenuse Saare
+,Diest
+,Kvetoslavov
+,Elizabeth
+,Fort Necessity
+,Nordborg
+,Sovet
+,Marpingen
+,Zawiszyn
+,Cesljeva Bara
+,Varkaus
+,Blace
+,Hamarvik
+RPN,Rosh Pina
+,Heilbad-Heiligenstadt
+,Caiolo
+,Caposile
+,Cassola
+,Chamois
+,Curtatone
+,Premaricco
+,Grave Di Papadopoli
+,Iseo Lake Airfield
+,Kong
+,La Speziana
+,Leonardo Da Vinci
+,Lodi
+,Massalengo
+,Montagnana
+,Montalto Dora
+,Livenza
+,Pegasus
+,Piancada
+,San Felice
+,Santa Apollinare
+,Santa Lucia
+,Trivignano Udinese
+,Vigarolo
+,Piacenza
+,Astigiana
+,Aviodelta
+,Banda Bassotti
+,Boglietto
+,Castellazzo
+,Castelnuovo Don Bosco
+,Fly Arb
+,Francavilla Bisio
+,Friel Ostellato
+,Ozzano Emilia
+,Lyra 34
+,Molinella
+,Pianfei
+,Reno Air Club
+,Rubbiano
+,Sassuolo
+,Tabularia
+,Valle Gaffaro
+,Vraglia
+,Vojka
+,Aero Club Valdarno
+,Aliscarlino
+,Alisoriano
+,Avioclub Elice
+,Avioclub Valdichiana
+,Aviosuperficie Del Fermano
+,Carocci
+,Centro Volo Serristori
+,Collina
+,Easy Flyte Ls
+,Fiano Romano
+,Grecciano
+,Guido Paci
+,Il Borro
+,Il Gabbiano
+,Il Pinguino
+,La Filanda
+,L Aquila
+,Madonna Di Loreto
+,Panicarola
+,Pratello
+,Rancia
+,Renzo Storai
+,Sagrantino
+,San Sepolcro
+,Trasimeno
+,Tronto Ls
+,Alqueidao
+,Atouguia Da Baleia
+,Azambuja
+,Beja
+,Benavente
+,Cabeceiras De Basto
+,Campinho
+,Cerval
+,Herdade Da Lameira
+,Herdade Da Zambujeira
+,Lagos
+,Palma
+,Sao Miguel De Laundos
+,Tojeira
+,Valdonas
+,Cabeco Da Vaca
+,Pegoes
+,Pombal
+,Ferreira Do Zezere
+,Lezirias
+,Casarao
+,Alentejo Air Park
+,Faias
+,Pias Longas
+,Balatonfured
+,Biharkeresztes
+,Budapest
+,Balkany
+,Tarragona
+,Tucano
+,Cacak
+,Elsesminde
+,Krusevac
+,Preveza
+,Cadiz
+GHV,Brasov
+TTB,Tortoli
+,Alcochete
+,Santa Margarida
+,Kragujevac
+,La Motte Chalancon
+,Timbakion
+,Biscarrosse
+,Dezmir
+,Honington
+COV,Tarsus
+,Enfield
+,Arnborg
+,Bolhede
+,Christianshede
+,Gesten
+,True
+,Tollose
+,Vojstrup
+,Koster
+,Malov
+,Rolfsted
+,Varde
+,Vejro
+,Craiova
+,Brackley
+,Cordoba
+,Erie
+,Zaragoza
+,Panicharevo
+,Sapareva Banya
+,Granada
+GWY,Galway
+,Thessaloniki
+,Muhu
+,Aliaguilla
+,Bedford
+,Beccles
+,Ejstruphede
+,Loncopue
+CSF,Creil
+,Tukums
+,Balti
+,Harlech
+,Perranporth
+,Erikousa
+,Mathraki
+,Othoni
+,Tinos
+,Kucova
+,Shkoder
+,Tapolca
+,Mallorca
+,Belozem
+,Pravets
+,Middenmeer
+,Madrid
+,Paslepa
+,Kamariotissa
+,Rugeley
+,Abergavenny
+,Aboyne
+,Skegness
+,Alexandroupolis
+,Othoni
+,Skopje
+,Malo Konjari
+,Shtip
+,Breznik
+,Furbara
+,Alnwick
+,Saffron Walden
+,Kilkeel
+,Corby
+,Balado
+,Thirsk
+,Tamworth
+,Swinderby
+,Limavady
+,Torrington
+,Penrith
+,Ledbury
+,Bicester
+,Ryde
+,Bognor Regis
+,Boston
+,Marham
+,Watford
+,Tetbury
+,Hereford
+,Garstang
+,Lincoln
+,Trowbridge
+,Kingarth
+,Bangor
+,Ashbourne
+,Sheffield
+,Lake Windermere
+,Leyland
+,Omagh
+,Stranraer
+,Newark
+,Ballymoney
+,Lyneham
+,Trowbridge
+,Chatteris
+,Andover
+,Dunsfold
+,Clacton
+,Marlborough
+,Canterbury
+,Sheffield
+,Alton
+,Baldock
+,St Andrews
+,Defford
+,Cromer
+,Culbokie
+,Boston
+,Crewe
+,Ashbourne
+,Corby
+DOC,Dornoch
+,Swindon
+,Oxford
+,Luton
+,Durham
+,North Berwick
+,Coningsby
+,Crieff
+,Kings Lynn
+,Ross On Wye
+,Whitstable
+,Colchester
+,Melksham
+,Trowbridge
+,Dunbar
+,Fearn
+,Elgin
+,Northampton
+,Berwick Upon Tweed
+,Winkleight
+,Dundee
+,Morpeth
+,Southampton
+,Gillingham
+,Sidmouth
+,Thirsk
+,Norwich
+,Buckingham
+,Doncaster
+,Sedgefield
+,Lichfield
+,Gamston
+FOA,Hametown
+,Colerne
+,Withernsea
+,Upminster
+,Gigha Island
+,Penrith
+,Fort Augustus
+,Salen
+,Castle Douglas
+,Barnstaple
+,Horncastle
+,Kings Lynn
+,Harwich
+,Haslemere
+,Dartmouth
+,Doncaster
+,Warrington
+,Hereford
+,Lincoln
+,Hexham
+,Omagh
+,Diss
+,Leighton Buzzard
+,Moreton In Marsh
+,Stratford Upon Avon
+,Horham
+,Newark
+,Much Wenlock
+,Harlow
+,Woodvale
+,Huntly
+,Horsham
+,Banbridge
+,Ely
+,St Andrews
+,Oxford
+,Carlisle
+,Lewes
+,Oswestry
+,Tonbridge
+,Kirkwall
+,Nottingham
+,Nottingham
+,Maidstone
+,Fakenham
+,Ludlow
+,Norwich
+,Market Drayton
+,Peterhead
+,Wells
+,Staplehurst
+,Hartland Point
+,Devizes
+,Huntingdon
+,Measham
+,Swindon
+,Dagali
+,Burham On Sea
+,Galashiels
+,Cleobury Mortimer
+,Cambridge
+,Wolverhampton
+,Ipswich
+,Kilrea
+,Newry
+,Colchester
+,Coningsby
+,Tain
+,Newport
+,Blandford Forum
+,Scunthorpe
+,Royston
+,Gloucester
+,Kidlington
+,Salisbury
+,Bedford
+,Paddock Wood
+,Port Talbot
+,Leicester
+,Penkridge
+OUK,Bruary Out Skerries
+,Gloucester
+,Derby
+,Jodrell Bank
+,Oxford
+,Llanelli
+,Hythe
+,Market Drayton
+,Pitsford
+,Sleaford
+,Loch Leven
+,Kidderminster
+,Newbury
+,Hadleight
+,Braintree
+,Newark On Trent
+,Merthyr Tydfil
+,Corby
+,Dover
+,Ashford
+,Haverfordwest
+,Lancaster
+,Kettering
+,York
+,York
+,Newquay
+,Preston
+,Salcombe
+,Sandy
+,Stamford
+,Bude
+,Shawbury
+,Telford
+,Banbury
+,Peterlee
+,Lichfield
+,Skegness
+,Horsham
+,Sollas
+,Hull
+,Wittering
+,Sheerness
+,Nuneaton
+,Woodham Ferrers
+,Crieff
+,Prestwick
+,Mablethorpe
+,Mablethorpe
+,Thirsk
+,Ely
+,Lewes
+,Tywyn
+,Lincoln
+,Norwich
+,Ashford
+,Badajoz
+,Royston
+,Northampton
+,Keswick
+,Henfield
+,Colerne
+,Whittlesey
+,Pontefract
+,Taunton
+,Brentwood
+,Haslemere
+,Bridgewater
+,Sheringham
+,Market Bosworth
+,Bath
+,Aberdeen
+,Harlow
+,Doncaster
+,Warminster
+,Holbeach
+,Slough
+,Ashford
+,Bodmin
+,Swindon
+,Redcar
+,Gizyn
+,Kupiskis
+,Perleberg
+,Kula
+,Pilis
+,Bad Waldsee
+,Kose
+,Iasi
+,La Tranche Sur Mer
+,Albacete
+,Toledo
+,Muellheim
+,Targu Mures
+,Locarno
+,Lone Pine
+,Tolmacs
+,Brasov
+,Ontario
+,Jarlsberg
+,Deckenpfronn
+,Minehead
+,Stoke On Trent
+,Warrington
+,Annalong
+,Lowestoft
+,Sulysap
+,Roth
+,Piatra Neamt
+,Newport
+,Dobbiaco
+,Miskolc
+,Albacete
+,Keevil
+,Verzej
+,Podcetrtek
+,Sostro
+,Wutoeschingen
+,Ballyboughal
+,Dunabogdany
+,Bath
+,Balatonlelle
+,Cserszegtomaj
+,Soltvadkert
+,Zalacsany
+,Farsund
+,Agios Nikolaos
+,Skopelos
+,Alimos
+,Erateini
+,Galaxidi
+,Ierissos
+,Totvazsony
+,Badajoz
+,Fertorakos
+,Itea
+,Kos
+,Nisyros
+,Oinousses
+,Palaiochora
+,Sifnos
+,Linaria
+,Vathy
+,Aigiali
+,Katapola
+,Csikeria
